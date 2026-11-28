@@ -1,0 +1,16 @@
+projectpath: "."
+
+paths:
+  split_output_dir: "output/split"
+  merge_output_dir: "output/merge"
+runtime:
+  log_level: "INFO"
+tools:
+  python: "/home/luolintao/miniconda3/envs/BigLin/bin/python"
+ultrastandard:
+  output_dir: "output/ultrastandard"
+  clean_output_dir: true
+  min_branch_length: 1e-8
+  ultrametric_tolerance: 1e-8
+  projection_mode: "constrained_height_fit"
+  primary_tree_input: null
